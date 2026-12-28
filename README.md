@@ -1,15 +1,18 @@
 # Student Records Manager
 
-A small Python program that manages student records using dictionaries and sets.
+A Python program that manages student records using dictionaries and sets.
 
 ## Features
 
 - Add students and grades
+- Show all students with their average grades
+- Find students by course
+- Save records so they stay after you exit
+- Show top students
 - Check course enrollment
-- Calculate average grades
-- List students by course
-- Find top students
 
 ## How to run
 
 `python student_records.py`
+
+Choose an option from the menu. Records are saved in `students.json`.
